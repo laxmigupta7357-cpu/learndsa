@@ -15,4 +15,16 @@
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/laxmigupta7357-cpu/learndsa/tree/master/0217-contains-duplicate) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/laxmigupta7357-cpu/learndsa/tree/master/0002-add-two-numbers) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/laxmigupta7357-cpu/learndsa/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/laxmigupta7357-cpu/learndsa/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
